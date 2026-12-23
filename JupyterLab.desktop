@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=JupyterLab
+Comment=Buka Lingkungan Data Science JupyterLab
+Exec=bash -c "jupyter lab --no-browser || python3 -m jupyterlab; exec bash"
+Icon=/usr/share/pixmaps/datalinux-logo.png
+Terminal=true
+Categories=Development;Science;

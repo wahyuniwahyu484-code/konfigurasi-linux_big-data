@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=PostgreSQL Terminal
+Comment=Buka Terminal Database PostgreSQL
+Exec=bash -c "echo 'Tips: ketik sudo -u postgres psql untuk masuk ke PostgreSQL'; exec bash"
+Icon=utilities-terminal
+Terminal=true
+Categories=Development;Database;
