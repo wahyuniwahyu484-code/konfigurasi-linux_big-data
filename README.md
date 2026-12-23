@@ -32,3 +32,152 @@ chmod +x *.sh
 - [ ] Klik *Generate ISO* di Cubic.
 - [ ] Uji file `.iso` di Virtual Machine (VirtualBox/VMware, RAM min. 4 GB) dan USB Flash Drive (**Ventoy**/**Rufus**).
 - [ ] Jalankan `./07_test_sistem.sh` di Live OS yang sudah booted, lalu simpan hasilnya untuk laporan.
+
+
+==================================================
+       PROYEK DATA SCIENCE - DATALINUX LIVE
+==================================================
+
+JUDUL:
+Analisis Data Penjualan Indomaret
+
+DESKRIPSI:
+Program ini merupakan proyek Data Science pada
+sistem operasi DataLinux Live.
+
+Program digunakan untuk menganalisis dataset
+penjualan Indomaret yang diperoleh dari Kaggle.
+
+Dataset terdiri dari 4.000 baris data dan 9 kolom
+yang mencakup informasi transaksi, produk,
+kategori, jumlah penjualan, harga, pendapatan,
+lokasi toko, dan metode pembayaran.
+
+TOOLS DAN LIBRARY:
+1. Python
+2. Pandas
+3. NumPy
+4. Matplotlib
+5. Seaborn
+6. Scikit-learn
+7. JupyterLab
+
+TAHAPAN ANALISIS:
+1. Membaca dataset penjualan.
+2. Menampilkan informasi dataset.
+3. Membersihkan data kosong.
+4. Menghapus data duplikat.
+5. Menghitung statistik deskriptif.
+6. Menghitung total pendapatan.
+7. Menganalisis pendapatan per produk.
+8. Menganalisis pendapatan per kategori.
+9. Menganalisis metode pembayaran.
+10. Menganalisis tren penjualan harian.
+11. Membuat visualisasi data.
+
+GRAFIK YANG DIHASILKAN:
+1. grafik_produk.png
+   Grafik pendapatan berdasarkan produk.
+
+2. grafik_kategori.png
+   Grafik pendapatan berdasarkan kategori.
+
+3. grafik_pembayaran.png
+   Grafik persentase metode pembayaran.
+
+4. grafik_tren_harian.png
+   Grafik tren pendapatan penjualan harian.
+
+FILE DALAM PROYEK:
+1. dataset_penjualan.csv
+   Dataset penjualan dari Kaggle.
+
+2. analisis_penjualan.py
+   Program Python untuk analisis data.
+
+3. README.txt
+   Dokumentasi proyek.
+
+CARA MENJALANKAN PROGRAM:
+
+1. Buka terminal Linux.
+2. Masuk ke direktori Demo_DataScience.
+3. Jalankan perintah berikut:
+
+   python3 analisis_penjualan.py
+
+OUTPUT:
+- Grafik pendapatan produk.
+- Grafik pendapatan kategori.
+- Grafik metode pembayaran.
+- Grafik tren penjualan harian.
+- dataset_penjualan_bersih.csv
+
+TUJUAN:
+Menerapkan pengolahan, analisis, dan visualisasi
+data penjualan menggunakan tools Data Science
+pada sistem operasi DataLinux Live.
+
+==================================================
+              DATALINUX LIVE
+==================================================
+
+# DataLinux - Data Science & Big Data
+
+## Deskripsi
+DataLinux merupakan sistem operasi Linux yang dikembangkan untuk mendukung kegiatan Data Science dan Big Data, seperti pengolahan data, analisis, visualisasi, dan Machine Learning.
+
+## Tools yang Digunakan
+- Python 3
+- JupyterLab
+- Pandas
+- NumPy
+- SciPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
+- PostgreSQL
+- Apache Spark (PySpark)
+- R
+
+## Demo Project: Analisis Data Penjualan
+
+Demo ini menggunakan dataset penjualan sebanyak 4.000 baris data.
+
+### Fitur Demo
+1. Membaca dataset CSV menggunakan Pandas.
+2. Mengolah dan membersihkan data.
+3. Menganalisis pendapatan berdasarkan kategori produk.
+4. Membuat visualisasi data.
+5. Membuat prediksi pendapatan menggunakan Linear Regression.
+6. Menyimpan dan membaca data melalui PostgreSQL.
+
+## Struktur Folder
+```text
+Demo_DataScience/
+├── dataset_penjualan.csv
+├── jupyter_book.ipynb
+└── analis_penjualan.py
+```
+
+## Cara Menjalankan Demo
+
+1. Buka JupyterLab.
+2. Buka file `jupyter_book.ipynb`.
+3. Jalankan setiap cell secara berurutan.
+4. Amati hasil analisis dan visualisasi.
+5. Pastikan PostgreSQL sudah aktif jika ingin menjalankan bagian database.
+
+## Database PostgreSQL
+
+- Nama database: database_penjualan
+- Nama tabel: penjualan
+- Jumlah data: 4.000 baris
+
+## Machine Learning
+
+Model yang digunakan adalah Linear Regression untuk memprediksi total pendapatan berdasarkan jumlah produk terjual dan harga satuan.
+
+## Pengembang
+Tim Pengembang DataLinux - (Data Science Stack, Database & Demo Engineer).
+
